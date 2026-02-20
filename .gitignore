@@ -1,0 +1,15 @@
+# Virtual Environment
+selenium/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node modules
+node_modules/
+dist/
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
