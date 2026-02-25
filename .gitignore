@@ -8,7 +8,9 @@ __pycache__/
 # Node modules
 node_modules/
 dist/
+output/
 npm-debug.log*
+.selenium_cache/
 
 # OS files
 .DS_Store

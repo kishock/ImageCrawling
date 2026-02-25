@@ -1,14 +1,18 @@
 {
   "name": "pythonselenium",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "dist/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "pw:test": "ts-node src/scripts/test-playwright.ts",
+    "ups:pw": "ts-node src/scripts/ups-tracking-playwright.ts",
+    "ups:api": "ts-node src/scripts/ups-tracking-api.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Playwright-based browser automation and UPS tracking scripts",
   "devDependencies": {
     "@types/node": "^25.3.0",
     "playwright": "^1.58.2",
